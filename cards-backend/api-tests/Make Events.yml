@@ -1,0 +1,45 @@
+
+info:
+  name: POST Event
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{baseURL}}/api/events"
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Bruno Test Event",
+        "start": "2026-12-15T14:00:00.000Z",
+        "end": "2026-12-15T15:00:00.000Z",
+        "allDay": false,
+        "location": "UCF",
+        "notes": "Created through Bruno",
+        "color": "#007AFF",
+        "category": "School"
+      }
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        if (res.getStatus() === 201 && res.getBody().event) {
+          bru.setVar("eventId", res.getBody().event._id);
+        }
+    - type: tests
+      code: |-
+        const body = res.getBody();
+
+        test("responds 201 Created", function () {
+          expect(res.getStatus()).to.equal(201);
+        });
+
+        test("returns the created event", function () {
+          expect(body.event.title).to.equal("Bruno Test Event");
+          expect(body.event._id).to.be.a("string");
+        });

@@ -1,0 +1,33 @@
+info:
+  name: Verify Email
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseURL}}/api/auth/verify/{{verificationToken}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: tests
+      code: |-
+        test("verifies the registered email", function () {
+          expect(res.getStatus()).to.equal(200);
+        });
+
+        test("returns a confirmation message", function () {
+          expect(res.getBody().message).to.include("Email verified successfully");
+        });
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+docs: |-
+  Run after Register and before Login.
+  Copy the raw token from the verification email into the Bruno environment variable
+  named verificationToken. This is necessary because the API stores only a hash
+  of the token and the email provider is external.
