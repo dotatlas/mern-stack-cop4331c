@@ -133,7 +133,6 @@ function NotificationTest() {
             body: `Test notification sent at ${new Date().toLocaleTimeString()}`,
             icon: '/vite.svg',
             tag: 'calendar-test',
-            renotify: true,
         }
         );
 

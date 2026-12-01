@@ -564,35 +564,35 @@ export default function Dashboard() {
     switch (accent) {
       case 'blue':
         return {
-          chip: 'bg-[#2C3E55]/12 border-l-[4px] border-[#2C3E55] text-[#1E2E40] hover:bg-[#2C3E55]/20',
+          chip: 'bg-[#2C3E55]/12 border-l-[4px] border-[#2C3E55] text-[#1A293A] hover:bg-[#2C3E55]/20',
           dot: 'bg-[#2C3E55]',
-          badge: 'bg-[#2C3E55]/15 text-[#1E2E40] border border-[#2C3E55]/30',
-          checkbox: 'text-[#2C3E55] border-[#2C3E55]/50 focus:ring-[#2C3E55]',
+          badge: 'bg-[#2C3E55]/15 text-[#1A293A] border border-[#2C3E55]/30',
+          checkbox: 'text-[#2C3E55] border-[#2C3E55]/60 focus:ring-[#2C3E55]',
           swatch: 'bg-[#2C3E55]',
         };
       case 'pink':
         return {
-          chip: 'bg-[#A85368]/12 border-l-[4px] border-[#A85368] text-[#632736] hover:bg-[#A85368]/20',
+          chip: 'bg-[#A85368]/12 border-l-[4px] border-[#A85368] text-[#591F2E] hover:bg-[#A85368]/20',
           dot: 'bg-[#A85368]',
-          badge: 'bg-[#A85368]/15 text-[#632736] border border-[#A85368]/30',
-          checkbox: 'text-[#A85368] border-[#A85368]/50 focus:ring-[#A85368]',
+          badge: 'bg-[#A85368]/15 text-[#591F2E] border border-[#A85368]/30',
+          checkbox: 'text-[#A85368] border-[#A85368]/60 focus:ring-[#A85368]',
           swatch: 'bg-[#A85368]',
         };
       case 'purple':
         return {
-          chip: 'bg-[#5E4068]/12 border-l-[4px] border-[#5E4068] text-[#3E2546] hover:bg-[#5E4068]/20',
+          chip: 'bg-[#5E4068]/12 border-l-[4px] border-[#5E4068] text-[#351D3D] hover:bg-[#5E4068]/20',
           dot: 'bg-[#5E4068]',
-          badge: 'bg-[#5E4068]/15 text-[#3E2546] border border-[#5E4068]/30',
-          checkbox: 'text-[#5E4068] border-[#5E4068]/50 focus:ring-[#5E4068]',
+          badge: 'bg-[#5E4068]/15 text-[#351D3D] border border-[#5E4068]/30',
+          checkbox: 'text-[#5E4068] border-[#5E4068]/60 focus:ring-[#5E4068]',
           swatch: 'bg-[#5E4068]',
         };
       case 'green':
       default:
         return {
-          chip: 'bg-[#355E48]/12 border-l-[4px] border-[#355E48] text-[#1E3E2D] hover:bg-[#355E48]/20',
+          chip: 'bg-[#355E48]/12 border-l-[4px] border-[#355E48] text-[#183526] hover:bg-[#355E48]/20',
           dot: 'bg-[#355E48]',
-          badge: 'bg-[#355E48]/15 text-[#1E3E2D] border border-[#355E48]/30',
-          checkbox: 'text-[#355E48] border-[#355E48]/50 focus:ring-[#355E48]',
+          badge: 'bg-[#355E48]/15 text-[#183526] border border-[#355E48]/30',
+          checkbox: 'text-[#355E48] border-[#355E48]/60 focus:ring-[#355E48]',
           swatch: 'bg-[#355E48]',
         };
     }
@@ -615,22 +615,22 @@ export default function Dashboard() {
               </span>
               <span className="inline-block w-2.5 h-2.5 rounded-full bg-[#355E48]"></span>
             </div>
-            <span className="text-xs font-sans font-bold uppercase tracking-widest text-[#7B6A5E] mt-1 block">
+            <span className="text-xs font-sans font-bold uppercase tracking-widest text-[#5C4D42] mt-1 block">
               Workspace & Schedule
             </span>
           </div>
         </div>
 
-        <div className="flex items-center gap-6 ml-auto">
+        <div className="flex items-center gap-4 sm:gap-6 ml-auto">
           <div className="text-right">
-            <div className="text-base sm:text-lg font-sans font-semibold text-[#6C5B4F] leading-tight">
+            <div className="text-base sm:text-lg font-sans font-semibold text-[#4A3D34] leading-tight">
               Welcome back,{' '}
               <span className="font-serif font-black text-[#4E2E1E] text-xl sm:text-2xl tracking-tight">
                 {userName || 'there'}
               </span>
             </div>
-            <div className="text-[11px] font-sans font-bold uppercase tracking-wider text-[#355E48] flex items-center justify-end gap-1.5 mt-0.5">
-              <span className="w-2 h-2 rounded-full bg-[#355E48]"></span>
+            <div className="text-[11px] font-sans font-bold uppercase tracking-wider text-[#264735] flex items-center justify-end gap-1.5 mt-0.5">
+              <span className="w-2 h-2 rounded-full bg-[#264735]"></span>
               Active Account
             </div>
           </div>
@@ -646,10 +646,10 @@ export default function Dashboard() {
               aria-checked={notificationsEnabled}
               onClick={toggleNotifications}
               disabled={notificationBusy}
-              className={`text-xs font-sans font-bold border-2 rounded-full px-4 py-2.5 transition cursor-pointer disabled:opacity-60 ${
+              className={`min-h-[44px] text-xs font-sans font-bold border-2 rounded-full px-5 py-2.5 transition cursor-pointer disabled:opacity-60 ${
                 notificationsEnabled
-                  ? 'bg-[#355E48] border-[#355E48] text-white'
-                  : 'bg-[#FAF5EE] border-[#CFBEAA] text-[#6C5B4F]'
+                  ? 'bg-[#264735] border-[#264735] text-white'
+                  : 'bg-[#FAF5EE] border-[#B8A48E] text-[#4A3D34]'
               }`}
             >
               {notificationBusy
@@ -661,7 +661,7 @@ export default function Dashboard() {
             {notificationMessage && (
               <span
                 role="status"
-                className="absolute top-full right-28 mt-1 w-64 text-right text-[11px] text-[#6C5B4F]"
+                className="absolute top-full right-28 mt-1 w-64 text-right text-[11px] text-[#4A3D34]"
               >
                 {notificationMessage}
               </span>
@@ -670,7 +670,7 @@ export default function Dashboard() {
 
           <button
             onClick={handleLogout}
-            className="text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] hover:text-[#2C211B] border-2 border-[#CFBEAA] hover:border-[#7B6A5E] rounded-full px-5 py-2.5 bg-[#FAF5EE] transition-all shadow-2xs active:scale-95 cursor-pointer"
+            className="min-h-[44px] text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] hover:text-[#2C211B] border-2 border-[#B8A48E] hover:border-[#5C4D42] rounded-full px-5 py-2.5 bg-[#FAF5EE] transition-all shadow-2xs active:scale-95 cursor-pointer"
           >
             Log Out
           </button>
@@ -685,14 +685,14 @@ export default function Dashboard() {
         <aside className="lg:col-span-4 space-y-7">
           {/* Action Card: Tabbed Creation Panel */}
           <div className="bg-[#FAF5EE] rounded-3xl border-2 border-[#DFD3C3] p-7 shadow-sm">
-            <div className="flex border-b-2 border-[#DFD3C3] mb-6">
+            <div className="flex border-b-2 border-[#DFD3C3] mb-6 gap-2">
               <button
                 type="button"
                 onClick={() => setPanelTab('event')}
-                className={`flex-1 pb-3.5 text-sm font-sans font-extrabold uppercase tracking-wider border-b-[3px] transition-all cursor-pointer ${
+                className={`flex-1 min-h-[44px] pb-3 text-sm font-sans font-extrabold uppercase tracking-wider border-b-[3px] transition-all cursor-pointer ${
                   panelTab === 'event'
                     ? 'border-[#4E2E1E] text-[#4E2E1E]'
-                    : 'border-transparent text-[#9C8A7C] hover:text-[#4E2E1E]'
+                    : 'border-transparent text-[#5C4D42] hover:text-[#2C211B]'
                 }`}
               >
                 + New Event
@@ -700,10 +700,10 @@ export default function Dashboard() {
               <button
                 type="button"
                 onClick={() => setPanelTab('reminder')}
-                className={`flex-1 pb-3.5 text-sm font-sans font-extrabold uppercase tracking-wider border-b-[3px] transition-all cursor-pointer ${
+                className={`flex-1 min-h-[44px] pb-3 text-sm font-sans font-extrabold uppercase tracking-wider border-b-[3px] transition-all cursor-pointer ${
                   panelTab === 'reminder'
-                    ? 'border-[#355E48] text-[#355E48]'
-                    : 'border-transparent text-[#9C8A7C] hover:text-[#355E48]'
+                    ? 'border-[#264735] text-[#264735]'
+                    : 'border-transparent text-[#5C4D42] hover:text-[#264735]'
                 }`}
               >
                 + Reminder
@@ -714,12 +714,16 @@ export default function Dashboard() {
             {panelTab === 'event' && (
               <form onSubmit={handleAddEvent} className="space-y-4">
                 <div>
-                  <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                  <label
+                    htmlFor="sidebar-event-title"
+                    className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                  >
                     Event Title
                   </label>
                   <input
+                    id="sidebar-event-title"
                     type="text"
-                    className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#AFA193] focus:border-[#4E2E1E] focus:ring-0 outline-none transition"
+                    className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#6E5E52] focus:border-[#4E2E1E] focus:ring-0 outline-none transition"
                     placeholder="e.g. COP4331 Presentation or Midterm"
                     value={eventTitle}
                     onChange={(e) => setEventTitle(e.target.value)}
@@ -729,24 +733,32 @@ export default function Dashboard() {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <label
+                      htmlFor="sidebar-event-date"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Date
                     </label>
                     <input
+                      id="sidebar-event-date"
                       type="date"
-                      className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#4E2E1E] focus:ring-0 outline-none transition"
+                      className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#4E2E1E] focus:ring-0 outline-none transition"
                       value={eventDate}
                       onChange={(e) => setEventDate(e.target.value)}
                       required
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <label
+                      htmlFor="sidebar-event-time"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Time (Optional)
                     </label>
                     <input
+                      id="sidebar-event-time"
                       type="text"
-                      className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#AFA193] focus:border-[#4E2E1E] focus:ring-0 outline-none transition"
+                      className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#6E5E52] focus:border-[#4E2E1E] focus:ring-0 outline-none transition"
                       placeholder="e.g. 2:00 PM"
                       value={eventTime}
                       onChange={(e) => setEventTime(e.target.value)}
@@ -756,11 +768,15 @@ export default function Dashboard() {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <label
+                      htmlFor="sidebar-event-category"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Category
                     </label>
                     <select
-                      className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-bold text-[#2C211B] focus:border-[#4E2E1E] focus:ring-0 outline-none transition"
+                      id="sidebar-event-category"
+                      className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-bold text-[#2C211B] focus:border-[#4E2E1E] focus:ring-0 outline-none transition"
                       value={eventCategory}
                       onChange={(e) => setEventCategory(e.target.value)}
                     >
@@ -772,10 +788,17 @@ export default function Dashboard() {
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <span
+                      id="sidebar-accent-label"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Accent Color
-                    </label>
-                    <div className="grid grid-cols-4 gap-1.5 pt-1">
+                    </span>
+                    <div
+                      role="group"
+                      aria-labelledby="sidebar-accent-label"
+                      className="grid grid-cols-4 gap-2 pt-0.5"
+                    >
                       {[
                         { key: 'blue', label: 'Dark Blue', color: 'bg-[#2C3E55]' },
                         { key: 'pink', label: 'Warm Pink', color: 'bg-[#A85368]' },
@@ -785,11 +808,13 @@ export default function Dashboard() {
                         <button
                           key={th.key}
                           type="button"
+                          aria-label={th.label}
+                          aria-pressed={eventAccent === th.key}
                           onClick={() => setEventAccent(th.key as any)}
-                          className={`h-9 rounded-xl flex items-center justify-center border-2 transition cursor-pointer ${
+                          className={`h-11 rounded-xl flex items-center justify-center border-2 transition cursor-pointer ${
                             eventAccent === th.key
                               ? 'border-[#2C211B] scale-105 shadow-sm'
-                              : 'border-transparent opacity-65 hover:opacity-100'
+                              : 'border-transparent opacity-75 hover:opacity-100'
                           } ${th.color}`}
                           title={th.label}
                         />
@@ -799,12 +824,16 @@ export default function Dashboard() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                  <label
+                    htmlFor="sidebar-event-notes"
+                    className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                  >
                     Notes
                   </label>
                   <textarea
+                    id="sidebar-event-notes"
                     rows={2}
-                    className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-medium text-[#2C211B] placeholder-[#AFA193] focus:border-[#4E2E1E] focus:ring-0 outline-none transition resize-none"
+                    className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-medium text-[#2C211B] placeholder-[#6E5E52] focus:border-[#4E2E1E] focus:ring-0 outline-none transition resize-none"
                     placeholder="Location, agenda, or details..."
                     value={eventNotes}
                     onChange={(e) => setEventNotes(e.target.value)}
@@ -813,7 +842,7 @@ export default function Dashboard() {
 
                 <button
                   type="submit"
-                  className="w-full bg-[#4E2E1E] hover:bg-[#3D2214] text-[#FAF5EE] font-sans font-bold py-3.5 rounded-2xl text-sm uppercase tracking-wider shadow-sm transition active:scale-[0.98] cursor-pointer"
+                  className="w-full min-h-[48px] bg-[#4E2E1E] hover:bg-[#3D2214] text-[#FAF5EE] font-sans font-bold py-3.5 rounded-2xl text-sm uppercase tracking-wider shadow-sm transition active:scale-[0.98] cursor-pointer"
                 >
                   Create Event
                 </button>
@@ -824,12 +853,16 @@ export default function Dashboard() {
             {panelTab === 'reminder' && (
               <form onSubmit={handleAddReminder} className="space-y-4">
                 <div>
-                  <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                  <label
+                    htmlFor="sidebar-reminder-text"
+                    className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                  >
                     Reminder Note
                   </label>
                   <input
+                    id="sidebar-reminder-text"
                     type="text"
-                    className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#AFA193] focus:border-[#355E48] focus:ring-0 outline-none transition"
+                    className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#6E5E52] focus:border-[#264735] focus:ring-0 outline-none transition"
                     placeholder="e.g. Submit project proposal"
                     value={reminderText}
                     onChange={(e) => setReminderText(e.target.value)}
@@ -838,29 +871,37 @@ export default function Dashboard() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                  <label
+                    htmlFor="sidebar-reminder-date"
+                    className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                  >
                     Due Date (Optional)
                   </label>
                   <input
+                    id="sidebar-reminder-date"
                     type="date"
-                    className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#355E48] focus:ring-0 outline-none transition"
+                    className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#264735] focus:ring-0 outline-none transition"
                     value={reminderDate}
                     onChange={(e) => setReminderDate(e.target.value)}
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                  <label
+                    htmlFor="sidebar-reminder-time"
+                    className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                  >
                     Due Time (Optional)
                   </label>
                   <input
+                    id="sidebar-reminder-time"
                     type="time"
-                    className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#355E48] focus:ring-0 outline-none transition"
+                    className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#264735] focus:ring-0 outline-none transition disabled:opacity-60"
                     value={reminderTime}
                     onChange={(e) => setReminderTime(e.target.value)}
                     disabled={!reminderDate}
                   />
                   {!reminderDate && (
-                    <p className="text-xs text-[#9C8A7C] mt-1">
+                    <p className="text-xs text-[#5C4D42] mt-1">
                       Select a due date first to add a time.
                     </p>
                   )}
@@ -868,7 +909,7 @@ export default function Dashboard() {
 
                 <button
                   type="submit"
-                  className="w-full bg-[#355E48] hover:bg-[#284936] text-[#FAF5EE] font-sans font-bold py-3.5 rounded-full text-sm uppercase tracking-wider shadow-sm transition active:scale-[0.98] cursor-pointer"
+                  className="w-full min-h-[48px] bg-[#264735] hover:bg-[#1D3829] text-[#FAF5EE] font-sans font-bold py-3.5 rounded-full text-sm uppercase tracking-wider shadow-sm transition active:scale-[0.98] cursor-pointer"
                 >
                   Save Reminder
                 </button>
@@ -881,9 +922,9 @@ export default function Dashboard() {
             <div className="flex items-center justify-between mb-5">
               <div className="flex items-center gap-2.5">
                 <h3 className="text-xl font-serif font-bold text-[#2C211B]">Reminders</h3>
-                <span className="w-2 h-2 rounded-full bg-[#355E48]"></span>
+                <span className="w-2 h-2 rounded-full bg-[#264735]"></span>
               </div>
-              <span className="text-xs bg-[#355E48]/15 text-[#1E3E2D] border border-[#355E48]/30 px-3 py-1 rounded-full font-sans font-bold uppercase tracking-wider">
+              <span className="text-xs bg-[#355E48]/15 text-[#183526] border border-[#355E48]/30 px-3 py-1 rounded-full font-sans font-bold uppercase tracking-wider">
                 {reminders.filter((r) => !r.completed).length} pending
               </span>
             </div>
@@ -898,41 +939,57 @@ export default function Dashboard() {
                     <form
                       key={r.id}
                       onSubmit={(e) => handleUpdateReminder(e, r.id)}
-                      className="p-3.5 rounded-2xl border-2 border-[#355E48] bg-[#FFFFFF] space-y-3 shadow-xs"
+                      className="p-3.5 rounded-2xl border-2 border-[#264735] bg-[#FFFFFF] space-y-3 shadow-xs"
                     >
+                      <label htmlFor={`edit-reminder-text-${r.id}`} className="sr-only">
+                        Reminder text
+                      </label>
                       <input
+                        id={`edit-reminder-text-${r.id}`}
                         type="text"
-                        className="w-full bg-[#FAF5EE] border-2 border-[#CFBEAA] rounded-xl p-2 text-sm font-semibold text-[#2C211B] focus:border-[#355E48] outline-none"
+                        className="w-full bg-[#FAF5EE] border-2 border-[#B8A48E] rounded-xl p-2 text-sm font-semibold text-[#2C211B] focus:border-[#264735] outline-none"
                         value={editReminderText}
                         onChange={(e) => setEditReminderText(e.target.value)}
                         required
                       />
                       <div className="grid grid-cols-2 gap-2">
-                        <input
-                          type="date"
-                          className="w-full bg-[#FAF5EE] border-2 border-[#CFBEAA] rounded-xl p-2 text-xs font-semibold text-[#2C211B] focus:border-[#355E48] outline-none"
-                          value={editReminderDate}
-                          onChange={(e) => setEditReminderDate(e.target.value)}
-                        />
-                        <input
-                          type="time"
-                          className="w-full bg-[#FAF5EE] border-2 border-[#CFBEAA] rounded-xl p-2 text-xs font-semibold text-[#2C211B] focus:border-[#355E48] outline-none"
-                          value={editReminderTime}
-                          onChange={(e) => setEditReminderTime(e.target.value)}
-                          disabled={!editReminderDate}
-                        />
+                        <div>
+                          <label htmlFor={`edit-reminder-date-${r.id}`} className="sr-only">
+                            Reminder due date
+                          </label>
+                          <input
+                            id={`edit-reminder-date-${r.id}`}
+                            type="date"
+                            className="w-full bg-[#FAF5EE] border-2 border-[#B8A48E] rounded-xl p-2 text-xs font-semibold text-[#2C211B] focus:border-[#264735] outline-none"
+                            value={editReminderDate}
+                            onChange={(e) => setEditReminderDate(e.target.value)}
+                          />
+                        </div>
+                        <div>
+                          <label htmlFor={`edit-reminder-time-${r.id}`} className="sr-only">
+                            Reminder due time
+                          </label>
+                          <input
+                            id={`edit-reminder-time-${r.id}`}
+                            type="time"
+                            className="w-full bg-[#FAF5EE] border-2 border-[#B8A48E] rounded-xl p-2 text-xs font-semibold text-[#2C211B] focus:border-[#264735] outline-none"
+                            value={editReminderTime}
+                            onChange={(e) => setEditReminderTime(e.target.value)}
+                            disabled={!editReminderDate}
+                          />
+                        </div>
                       </div>
                       <div className="flex justify-end gap-2">
                         <button
                           type="button"
                           onClick={() => setEditingReminderId(null)}
-                          className="px-3 py-1.5 text-xs font-bold uppercase tracking-wider text-[#6C5B4F] hover:text-[#2C211B] rounded-full cursor-pointer"
+                          className="min-h-[36px] px-3.5 py-1.5 text-xs font-bold uppercase tracking-wider text-[#4A3D34] hover:text-[#2C211B] rounded-full cursor-pointer"
                         >
                           Cancel
                         </button>
                         <button
                           type="submit"
-                          className="px-4 py-1.5 bg-[#355E48] hover:bg-[#284936] text-[#FAF5EE] text-xs font-bold uppercase tracking-wider rounded-full cursor-pointer"
+                          className="min-h-[36px] px-4 py-1.5 bg-[#264735] hover:bg-[#1D3829] text-[#FAF5EE] text-xs font-bold uppercase tracking-wider rounded-full cursor-pointer"
                         >
                           Save
                         </button>
@@ -947,51 +1004,54 @@ export default function Dashboard() {
                     onClick={() => toggleReminder(r.id)}
                     className={`flex items-start gap-3.5 p-3.5 rounded-2xl border-2 transition-all cursor-pointer select-none ${
                       r.completed
-                        ? 'bg-[#ECE1D2]/50 border-[#CFBEAA]/60 opacity-60'
-                        : 'bg-[#FFFFFF] border-[#DFD3C3] hover:border-[#CFBEAA] shadow-2xs'
+                        ? 'bg-[#ECE1D2]/50 border-[#CFBEAA]/60 opacity-75'
+                        : 'bg-[#FFFFFF] border-[#DFD3C3] hover:border-[#B8A48E] shadow-2xs'
                     }`}
                   >
                     <input
                       type="checkbox"
+                      aria-label={`Mark "${r.text}" as ${r.completed ? 'incomplete' : 'complete'}`}
                       checked={r.completed}
                       onChange={() => toggleReminder(r.id)}
                       onClick={(e) => e.stopPropagation()}
-                      className={`mt-1 h-4 w-4 rounded border-2 bg-transparent cursor-pointer ${styles.checkbox}`}
+                      className={`mt-1 h-5 w-5 rounded border-2 bg-transparent cursor-pointer ${styles.checkbox}`}
                     />
                     <div className="flex-1 min-w-0">
                       <div
                         className={`text-sm font-sans font-bold ${
-                          r.completed ? 'line-through text-[#9C8A7C]' : 'text-[#2C211B]'
+                          r.completed ? 'line-through text-[#5C4D42]' : 'text-[#2C211B]'
                         }`}
                       >
                         {r.text}
                       </div>
                       {r.date && (
-                        <div className="text-xs font-sans font-semibold text-[#7B6A5E] mt-0.5 flex items-center gap-1.5">
+                        <div className="text-xs font-sans font-semibold text-[#5C4D42] mt-0.5 flex items-center gap-1.5">
                           <span className={`inline-block w-2 h-2 rounded-full ${styles.dot}`}></span>
                           {r.date}
                           {r.time && ` • ${r.time}`}
                         </div>
                       )}
                     </div>
-                    <div className="flex items-center gap-1.5 shrink-0">
+                    <div className="flex items-center gap-2 shrink-0">
                       <button
                         type="button"
+                        aria-label={`Edit reminder ${r.text}`}
                         onClick={(e) => {
                           e.stopPropagation();
                           startEditingReminder(r);
                         }}
-                        className="text-[11px] font-bold uppercase tracking-wider text-[#6C5B4F] hover:text-[#2C211B] px-2 py-1 rounded-lg hover:bg-[#ECE1D2] transition cursor-pointer"
+                        className="min-h-[36px] text-xs font-bold uppercase tracking-wider text-[#4A3D34] hover:text-[#2C211B] px-3 py-1.5 rounded-lg hover:bg-[#ECE1D2] transition cursor-pointer"
                       >
                         Edit
                       </button>
                       <button
                         type="button"
+                        aria-label={`Delete reminder ${r.text}`}
                         onClick={(e) => {
                           e.stopPropagation();
                           handleDeleteReminder(r.id);
                         }}
-                        className="text-[11px] font-bold uppercase tracking-wider text-[#A85368] hover:text-[#632736] px-2 py-1 rounded-lg hover:bg-[#A85368]/10 transition cursor-pointer"
+                        className="min-h-[36px] text-xs font-bold uppercase tracking-wider text-[#7D2E42] hover:text-[#591F2E] px-3 py-1.5 rounded-lg hover:bg-[#A85368]/15 transition cursor-pointer"
                       >
                         Del
                       </button>
@@ -1011,21 +1071,22 @@ export default function Dashboard() {
                 <h2 className="text-2xl sm:text-3xl font-serif font-black tracking-tight text-[#2C211B]">
                   {monthNames[currentMonth]} {currentYear}
                 </h2>
-                <span className="px-3 py-1 rounded-full text-[11px] font-sans font-black uppercase tracking-wider bg-[#355E48]/15 text-[#1E3E2D] border border-[#355E48]/30">
+                <span className="px-3 py-1 rounded-full text-[11px] font-sans font-black uppercase tracking-wider bg-[#355E48]/15 text-[#183526] border border-[#355E48]/30">
                   Monthly Schedule
                 </span>
               </div>
-              <p className="text-xs font-sans font-bold uppercase tracking-wider text-[#7B6A5E] mt-1.5">
+              <p className="text-xs font-sans font-bold uppercase tracking-wider text-[#5C4D42] mt-1.5">
                 {events.length} events scheduled
               </p>
             </div>
 
             <div className="flex items-center gap-3">
-              <div className="flex items-center bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-full p-1 shadow-xs">
+              <div className="flex items-center gap-1 bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-full p-1 shadow-xs">
                 <button
                   type="button"
                   onClick={prevMonth}
-                  className="w-8 h-8 flex items-center justify-center hover:bg-[#ECE1D2] text-[#6C5B4F] hover:text-[#2C211B] font-black text-base rounded-full transition cursor-pointer"
+                  aria-label="Previous Month"
+                  className="w-10 h-10 flex items-center justify-center hover:bg-[#ECE1D2] text-[#4A3D34] hover:text-[#2C211B] font-black text-base rounded-full transition cursor-pointer"
                   title="Previous Month"
                 >
                   &larr;
@@ -1033,14 +1094,15 @@ export default function Dashboard() {
                 <button
                   type="button"
                   onClick={jumpToToday}
-                  className="px-4 py-1 text-xs font-sans font-black uppercase tracking-wider text-[#2C211B] hover:bg-[#4E2E1E] hover:text-[#FAF5EE] rounded-full transition cursor-pointer"
+                  className="min-h-[40px] px-4 py-1 text-xs font-sans font-black uppercase tracking-wider text-[#2C211B] hover:bg-[#4E2E1E] hover:text-[#FAF5EE] rounded-full transition cursor-pointer"
                 >
                   Today
                 </button>
                 <button
                   type="button"
                   onClick={nextMonth}
-                  className="w-8 h-8 flex items-center justify-center hover:bg-[#ECE1D2] text-[#6C5B4F] hover:text-[#2C211B] font-black text-base rounded-full transition cursor-pointer"
+                  aria-label="Next Month"
+                  className="w-10 h-10 flex items-center justify-center hover:bg-[#ECE1D2] text-[#4A3D34] hover:text-[#2C211B] font-black text-base rounded-full transition cursor-pointer"
                   title="Next Month"
                 >
                   &rarr;
@@ -1054,7 +1116,7 @@ export default function Dashboard() {
               (day) => (
                 <div
                   key={day}
-                  className="py-3 text-[11px] font-sans font-black text-[#5C4A3E] uppercase tracking-wider"
+                  className="py-3 text-[11px] font-sans font-black text-[#4A3D34] uppercase tracking-wider"
                 >
                   <span className="hidden md:inline">{day}</span>
                   <span className="md:hidden">{day.slice(0, 3)}</span>
@@ -1097,14 +1159,14 @@ export default function Dashboard() {
                       className={`text-xs font-sans font-black w-7 h-7 flex items-center justify-center rounded-full transition ${
                         isToday
                           ? 'bg-[#4E2E1E] text-[#FAF5EE] shadow-sm ring-2 ring-[#4E2E1E]/20'
-                          : 'text-[#6C5B4F]'
+                          : 'text-[#4A3D34]'
                       }`}
                     >
                       {day}
                     </span>
                   </div>
 
-                  <div className="flex-1 space-y-1.5 overflow-y-auto max-h-[95px]">
+                  <div className="flex-1 space-y-2 overflow-y-auto max-h-[95px]">
                     {dayEvents.map((ev) => {
                       const styles = getAccentStyles(ev.accent);
                       return (
@@ -1115,10 +1177,10 @@ export default function Dashboard() {
                             e.stopPropagation();
                             openEventModal(ev);
                           }}
-                          className={`w-full text-left p-2 rounded-xl text-xs font-sans font-bold truncate block shadow-xs transition cursor-pointer ${styles.chip}`}
+                          className={`w-full min-h-[34px] text-left p-2 rounded-xl text-xs font-sans font-bold truncate block shadow-xs transition cursor-pointer ${styles.chip}`}
                         >
                           {ev.time && (
-                            <span className="font-semibold opacity-75 mr-1.5">{ev.time}</span>
+                            <span className="font-semibold opacity-85 mr-1.5">{ev.time}</span>
                           )}
                           {ev.title}
                         </button>
@@ -1148,6 +1210,9 @@ export default function Dashboard() {
           onClick={closeEventModal}
         >
           <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="event-details-modal-title"
             className="bg-[#FAF5EE] rounded-3xl shadow-2xl max-w-lg w-full border-2 border-[#CFBEAA] overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
@@ -1158,14 +1223,18 @@ export default function Dashboard() {
                     getAccentStyles(isEditingEvent ? editEventAccent : selectedEvent.accent).dot
                   }`}
                 ></span>
-                <h4 className="text-xl font-serif font-black text-[#2C211B]">
+                <h4
+                  id="event-details-modal-title"
+                  className="text-xl font-serif font-black text-[#2C211B]"
+                >
                   {isEditingEvent ? 'Edit Event' : 'Event Details'}
                 </h4>
               </div>
               <button
                 type="button"
+                aria-label="Close modal"
                 onClick={closeEventModal}
-                className="text-[#7B6A5E] hover:text-[#2C211B] w-8 h-8 flex items-center justify-center rounded-full hover:bg-[#ECE1D2] text-xl font-black transition cursor-pointer"
+                className="text-[#4A3D34] hover:text-[#2C211B] w-10 h-10 flex items-center justify-center rounded-full hover:bg-[#ECE1D2] text-xl font-black transition cursor-pointer"
               >
                 &times;
               </button>
@@ -1175,12 +1244,16 @@ export default function Dashboard() {
               <form onSubmit={handleUpdateEvent}>
                 <div className="p-7 space-y-4">
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <label
+                      htmlFor="edit-event-title"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Event Title
                     </label>
                     <input
+                      id="edit-event-title"
                       type="text"
-                      className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
+                      className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
                       value={editEventTitle}
                       onChange={(e) => setEditEventTitle(e.target.value)}
                       required
@@ -1189,24 +1262,32 @@ export default function Dashboard() {
 
                   <div className="grid grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                      <label
+                        htmlFor="edit-event-date"
+                        className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                      >
                         Date
                       </label>
                       <input
+                        id="edit-event-date"
                         type="date"
-                        className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
+                        className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
                         value={editEventDate}
                         onChange={(e) => setEditEventDate(e.target.value)}
                         required
                       />
                     </div>
                     <div>
-                      <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                      <label
+                        htmlFor="edit-event-time"
+                        className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                      >
                         Time (Optional)
                       </label>
                       <input
+                        id="edit-event-time"
                         type="text"
-                        className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#AFA193] focus:border-[#4E2E1E] outline-none"
+                        className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#6E5E52] focus:border-[#4E2E1E] outline-none"
                         placeholder="e.g. 2:00 PM"
                         value={editEventTime}
                         onChange={(e) => setEditEventTime(e.target.value)}
@@ -1216,11 +1297,15 @@ export default function Dashboard() {
 
                   <div className="grid grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                      <label
+                        htmlFor="edit-event-category"
+                        className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                      >
                         Category
                       </label>
                       <select
-                        className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-bold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
+                        id="edit-event-category"
+                        className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-bold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
                         value={editEventCategory}
                         onChange={(e) => setEditEventCategory(e.target.value)}
                       >
@@ -1232,10 +1317,17 @@ export default function Dashboard() {
                       </select>
                     </div>
                     <div>
-                      <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                      <span
+                        id="edit-accent-label"
+                        className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                      >
                         Accent Color
-                      </label>
-                      <div className="grid grid-cols-4 gap-1.5 pt-1">
+                      </span>
+                      <div
+                        role="group"
+                        aria-labelledby="edit-accent-label"
+                        className="grid grid-cols-4 gap-2 pt-0.5"
+                      >
                         {[
                           { key: 'blue', label: 'Dark Blue', color: 'bg-[#2C3E55]' },
                           { key: 'pink', label: 'Warm Pink', color: 'bg-[#A85368]' },
@@ -1245,11 +1337,13 @@ export default function Dashboard() {
                           <button
                             key={th.key}
                             type="button"
+                            aria-label={th.label}
+                            aria-pressed={editEventAccent === th.key}
                             onClick={() => setEditEventAccent(th.key as any)}
-                            className={`h-9 rounded-xl flex items-center justify-center border-2 transition cursor-pointer ${
+                            className={`h-11 rounded-xl flex items-center justify-center border-2 transition cursor-pointer ${
                               editEventAccent === th.key
                                 ? 'border-[#2C211B] scale-105 shadow-sm'
-                                : 'border-transparent opacity-65 hover:opacity-100'
+                                : 'border-transparent opacity-75 hover:opacity-100'
                             } ${th.color}`}
                             title={th.label}
                           />
@@ -1259,12 +1353,16 @@ export default function Dashboard() {
                   </div>
 
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <label
+                      htmlFor="edit-event-notes"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Notes
                     </label>
                     <textarea
+                      id="edit-event-notes"
                       rows={3}
-                      className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-medium text-[#2C211B] focus:border-[#4E2E1E] outline-none resize-none"
+                      className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-medium text-[#2C211B] focus:border-[#4E2E1E] outline-none resize-none"
                       value={editEventNotes}
                       onChange={(e) => setEditEventNotes(e.target.value)}
                     />
@@ -1275,13 +1373,13 @@ export default function Dashboard() {
                   <button
                     type="button"
                     onClick={() => setIsEditingEvent(false)}
-                    className="px-5 py-2 bg-[#FAF5EE] border-2 border-[#CFBEAA] hover:bg-[#ECE1D2] text-[#6C5B4F] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
+                    className="min-h-[44px] px-5 py-2 bg-[#FAF5EE] border-2 border-[#B8A48E] hover:bg-[#ECE1D2] text-[#4A3D34] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
                   >
                     Cancel
                   </button>
                   <button
                     type="submit"
-                    className="px-6 py-2 bg-[#4E2E1E] hover:bg-[#3D2214] text-[#FAF5EE] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
+                    className="min-h-[44px] px-6 py-2 bg-[#4E2E1E] hover:bg-[#3D2214] text-[#FAF5EE] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
                   >
                     Save Changes
                   </button>
@@ -1291,7 +1389,7 @@ export default function Dashboard() {
               <>
                 <div className="p-7 space-y-5">
                   <div>
-                    <span className="text-xs uppercase font-sans font-black tracking-wider text-[#9C8A7C] block mb-1">
+                    <span className="text-xs uppercase font-sans font-black tracking-wider text-[#5C4D42] block mb-1">
                       Title
                     </span>
                     <div className="text-2xl font-serif font-black text-[#2C211B]">
@@ -1300,7 +1398,7 @@ export default function Dashboard() {
                   </div>
                   <div className="grid grid-cols-2 gap-4">
                     <div>
-                      <span className="text-xs uppercase font-sans font-black tracking-wider text-[#9C8A7C] block mb-1">
+                      <span className="text-xs uppercase font-sans font-black tracking-wider text-[#5C4D42] block mb-1">
                         Date & Time
                       </span>
                       <div className="text-sm font-sans font-black text-[#4E2E1E]">
@@ -1309,7 +1407,7 @@ export default function Dashboard() {
                       </div>
                     </div>
                     <div>
-                      <span className="text-xs uppercase font-sans font-black tracking-wider text-[#9C8A7C] block mb-1">
+                      <span className="text-xs uppercase font-sans font-black tracking-wider text-[#5C4D42] block mb-1">
                         Category
                       </span>
                       <span
@@ -1323,10 +1421,10 @@ export default function Dashboard() {
                   </div>
                   {selectedEvent.notes && (
                     <div>
-                      <span className="text-xs uppercase font-sans font-black tracking-wider text-[#9C8A7C] block mb-1">
+                      <span className="text-xs uppercase font-sans font-black tracking-wider text-[#5C4D42] block mb-1">
                         Notes
                       </span>
-                      <div className="p-4 bg-[#FFFFFF] rounded-2xl text-sm font-sans font-medium text-[#46382F] border-2 border-[#DFD3C3] whitespace-pre-wrap leading-relaxed">
+                      <div className="p-4 bg-[#FFFFFF] rounded-2xl text-sm font-sans font-medium text-[#2C211B] border-2 border-[#DFD3C3] whitespace-pre-wrap leading-relaxed">
                         {selectedEvent.notes}
                       </div>
                     </div>
@@ -1337,22 +1435,22 @@ export default function Dashboard() {
                   <button
                     type="button"
                     onClick={() => handleDeleteEvent(selectedEvent.id)}
-                    className="px-5 py-2 bg-[#A85368]/15 border-2 border-[#A85368]/30 hover:bg-[#A85368] hover:text-white text-[#632736] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
+                    className="min-h-[44px] px-5 py-2 bg-[#A85368]/15 border-2 border-[#A85368]/40 hover:bg-[#A85368] hover:text-white text-[#591F2E] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
                   >
                     Delete
                   </button>
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex items-center gap-3">
                     <button
                       type="button"
                       onClick={() => startEditingEvent(selectedEvent)}
-                      className="px-6 py-2 bg-[#4E2E1E] hover:bg-[#3D2214] text-[#FAF5EE] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
+                      className="min-h-[44px] px-6 py-2 bg-[#4E2E1E] hover:bg-[#3D2214] text-[#FAF5EE] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
                     >
                       Edit
                     </button>
                     <button
                       type="button"
                       onClick={closeEventModal}
-                      className="px-6 py-2 bg-[#FAF5EE] border-2 border-[#CFBEAA] hover:bg-[#ECE1D2] text-[#4E2E1E] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
+                      className="min-h-[44px] px-6 py-2 bg-[#FAF5EE] border-2 border-[#B8A48E] hover:bg-[#ECE1D2] text-[#4E2E1E] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
                     >
                       Close
                     </button>
@@ -1373,18 +1471,27 @@ export default function Dashboard() {
           onClick={() => setShowAddEventModal(false)}
         >
           <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="add-event-modal-title"
             className="bg-[#FAF5EE] rounded-3xl shadow-2xl max-w-lg w-full border-2 border-[#CFBEAA] overflow-hidden"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="p-6 border-b-2 border-[#DFD3C3] bg-[#F2E8DC] flex items-center justify-between">
               <div className="flex items-center gap-2.5">
                 <span className={`w-3 h-3 rounded-full ${getAccentStyles(eventAccent).dot}`}></span>
-                <h4 className="text-xl font-serif font-black text-[#2C211B]">Add Event</h4>
+                <h4
+                  id="add-event-modal-title"
+                  className="text-xl font-serif font-black text-[#2C211B]"
+                >
+                  Add Event
+                </h4>
               </div>
               <button
                 type="button"
+                aria-label="Close modal"
                 onClick={() => setShowAddEventModal(false)}
-                className="text-[#7B6A5E] hover:text-[#2C211B] w-8 h-8 flex items-center justify-center rounded-full hover:bg-[#ECE1D2] text-xl font-black transition cursor-pointer"
+                className="text-[#4A3D34] hover:text-[#2C211B] w-10 h-10 flex items-center justify-center rounded-full hover:bg-[#ECE1D2] text-xl font-black transition cursor-pointer"
               >
                 &times;
               </button>
@@ -1393,13 +1500,17 @@ export default function Dashboard() {
             <form onSubmit={handleAddEvent}>
               <div className="p-7 space-y-4">
                 <div>
-                  <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                  <label
+                    htmlFor="modal-event-title"
+                    className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                  >
                     Event Title
                   </label>
                   <input
+                    id="modal-event-title"
                     type="text"
                     autoFocus
-                    className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#AFA193] focus:border-[#4E2E1E] outline-none"
+                    className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#6E5E52] focus:border-[#4E2E1E] outline-none"
                     placeholder="e.g. COP4331 Presentation or Midterm"
                     value={eventTitle}
                     onChange={(e) => setEventTitle(e.target.value)}
@@ -1409,24 +1520,32 @@ export default function Dashboard() {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <label
+                      htmlFor="modal-event-date"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Date
                     </label>
                     <input
+                      id="modal-event-date"
                       type="date"
-                      className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
+                      className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
                       value={eventDate}
                       onChange={(e) => setEventDate(e.target.value)}
                       required
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <label
+                      htmlFor="modal-event-time"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Time (Optional)
                     </label>
                     <input
+                      id="modal-event-time"
                       type="text"
-                      className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#AFA193] focus:border-[#4E2E1E] outline-none"
+                      className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-semibold text-[#2C211B] placeholder-[#6E5E52] focus:border-[#4E2E1E] outline-none"
                       placeholder="e.g. 2:00 PM"
                       value={eventTime}
                       onChange={(e) => setEventTime(e.target.value)}
@@ -1436,11 +1555,15 @@ export default function Dashboard() {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <label
+                      htmlFor="modal-event-category"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Category
                     </label>
                     <select
-                      className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-bold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
+                      id="modal-event-category"
+                      className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-bold text-[#2C211B] focus:border-[#4E2E1E] outline-none"
                       value={eventCategory}
                       onChange={(e) => setEventCategory(e.target.value)}
                     >
@@ -1452,10 +1575,17 @@ export default function Dashboard() {
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                    <span
+                      id="modal-accent-label"
+                      className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                    >
                       Accent Color
-                    </label>
-                    <div className="grid grid-cols-4 gap-1.5 pt-1">
+                    </span>
+                    <div
+                      role="group"
+                      aria-labelledby="modal-accent-label"
+                      className="grid grid-cols-4 gap-2 pt-0.5"
+                    >
                       {[
                         { key: 'blue', label: 'Dark Blue', color: 'bg-[#2C3E55]' },
                         { key: 'pink', label: 'Warm Pink', color: 'bg-[#A85368]' },
@@ -1465,11 +1595,13 @@ export default function Dashboard() {
                         <button
                           key={th.key}
                           type="button"
+                          aria-label={th.label}
+                          aria-pressed={eventAccent === th.key}
                           onClick={() => setEventAccent(th.key as any)}
-                          className={`h-9 rounded-xl flex items-center justify-center border-2 transition cursor-pointer ${
+                          className={`h-11 rounded-xl flex items-center justify-center border-2 transition cursor-pointer ${
                             eventAccent === th.key
                               ? 'border-[#2C211B] scale-105 shadow-sm'
-                              : 'border-transparent opacity-65 hover:opacity-100'
+                              : 'border-transparent opacity-75 hover:opacity-100'
                           } ${th.color}`}
                           title={th.label}
                         />
@@ -1479,12 +1611,16 @@ export default function Dashboard() {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#6C5B4F] mb-1.5">
+                  <label
+                    htmlFor="modal-event-notes"
+                    className="block text-xs font-sans font-bold uppercase tracking-wider text-[#4A3D34] mb-1.5"
+                  >
                     Notes
                   </label>
                   <textarea
+                    id="modal-event-notes"
                     rows={2}
-                    className="w-full bg-[#FFFFFF] border-2 border-[#CFBEAA] rounded-2xl p-3 text-sm font-medium text-[#2C211B] placeholder-[#AFA193] focus:border-[#4E2E1E] outline-none resize-none"
+                    className="w-full bg-[#FFFFFF] border-2 border-[#B8A48E] rounded-2xl p-3 text-sm font-medium text-[#2C211B] placeholder-[#6E5E52] focus:border-[#4E2E1E] outline-none resize-none"
                     placeholder="Location, agenda, or details..."
                     value={eventNotes}
                     onChange={(e) => setEventNotes(e.target.value)}
@@ -1496,13 +1632,13 @@ export default function Dashboard() {
                 <button
                   type="button"
                   onClick={() => setShowAddEventModal(false)}
-                  className="px-5 py-2 bg-[#FAF5EE] border-2 border-[#CFBEAA] hover:bg-[#ECE1D2] text-[#6C5B4F] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
+                  className="min-h-[44px] px-5 py-2 bg-[#FAF5EE] border-2 border-[#B8A48E] hover:bg-[#ECE1D2] text-[#4A3D34] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="px-6 py-2 bg-[#4E2E1E] hover:bg-[#3D2214] text-[#FAF5EE] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
+                  className="min-h-[44px] px-6 py-2 bg-[#4E2E1E] hover:bg-[#3D2214] text-[#FAF5EE] font-sans font-black text-xs uppercase tracking-wider rounded-full transition cursor-pointer"
                 >
                   Create Event
                 </button>
